@@ -1,0 +1,93 @@
+{
+    "authorization": {
+        "action": "Microsoft.Network/virtualNetworks/write",
+        "scope": "/subscriptions/fc26c807-0019-4a52-bbc9-83b6ae5ec3f9/resourcegroups/AZ-900-lab-dio/providers/Microsoft.Network/virtualNetworks/VNETB"
+    },
+    "caller": "adriano.cruz@ms.senai.br",
+    "channels": "Operation",
+    "claims": {
+        "aud": "https://management.core.windows.net/",
+        "iss": "https://sts.windows.net/007de091-a738-4be9-a2c0-a430e69d2e92/",
+        "iat": "1758759579",
+        "nbf": "1758759579",
+        "exp": "1758765203",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "acrs": "p1",
+        "aio": "AcQAO/8aAAAAytWqmS02ly21rFB8m0uYvOA7V9MFE8fsKYZbmxk+B8GrCMsVZiC+Xhl8Xc5re4IFZl37FkxYL+ed/T5U/grEUEEEJ2PPRb+uMfXuUd2O2dTB0C1k3/CQgDCBgAO2RB2eLgXiaqyNT+1ShQeK0AI5uhPpVLmYbTb1j3ed22iCLFhPnGd/YIa2zZrBRPuxOf850fWHBhjxdLqXPtoICKkjS2yTFBk7ExA0aOogG9BtHEgCP5FQ1GnULOOwLlD0bA1a",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,rsa,mfa",
+        "appid": "c44b4083-3bb0-49c1-b47d-974e53cbdf3c",
+        "appidacr": "0",
+        "http://schemas.microsoft.com/2012/01/devicecontext/claims/identifier": "60cd8c90-059e-449a-aab1-b0228b4f8644",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Cruz de Oliveira",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Adriano",
+        "groups": "0516c704-ef93-4bc8-b881-45922135a806,14207131-eb3c-4668-a42b-981f2f190421,3020b43f-ba77-4c64-a48a-cee17bab8270,5f5ff55e-70f9-4fcc-84a6-4b6ca82b4d49,01ac3c9c-81b2-457e-a86b-d63c6560bab2,b54766aa-e8dd-4e2c-9076-51aaa97a765e,770501b7-7efd-47e2-8180-77a4f29f8d70,8591a1d0-2321-4675-ba7b-5b1a3df320b9,e5beb5d3-feac-4b1a-861a-09f04daa6fc4,83fb43f3-c723-4440-8464-64e1b618f249",
+        "idtyp": "user",
+        "ipaddr": "2804:ebc:9004:b900:3127:7aa5:5669:c493",
+        "name": "Adriano Cruz de Oliveira",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "ca276be8-6deb-43b3-83fe-ab9a5a36caac",
+        "onprem_sid": "S-1-5-21-2732020861-702353534-1145396979-28778",
+        "puid": "100320048947F7E6",
+        "rh": "1.AVgAkeB9ADin6UuiwKQw5p0ukkZIf3kAutdPukPawfj2MBPyAPpYAA.",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "sid": "006b25c9-a6a1-29fb-e3de-35bd66cddb56",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "6vLkFFe8YU7k-b3cDRcFE_YHnQyqsSJ0wGWAv4EPTXA",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "007de091-a738-4be9-a2c0-a430e69d2e92",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "adriano.cruz@ms.senai.br",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn": "adriano.cruz@ms.senai.br",
+        "uti": "Oda2oTGYwkS0hUVmMhwlAA",
+        "ver": "1.0",
+        "xms_ftd": "VGVY15loF4AH6a9HJdlKt4BE-o4LcZRUmE8HFBdiHH0BdXN3ZXN0My1kc21z",
+        "xms_idrel": "1 26",
+        "xms_tcdt": "1367844430"
+    },
+    "correlationId": "ef53744e-5eab-4179-bd95-e937fb23a7b2",
+    "description": "",
+    "eventDataId": "126f84db-d5bd-46aa-949d-47391971d4e9",
+    "eventName": {
+        "value": "EndRequest",
+        "localizedValue": "Encerrar solicitação"
+    },
+    "category": {
+        "value": "Administrative",
+        "localizedValue": "Administrativo"
+    },
+    "eventTimestamp": "2025-09-25T00:50:39.1281768Z",
+    "id": "/subscriptions/fc26c807-0019-4a52-bbc9-83b6ae5ec3f9/resourcegroups/AZ-900-lab-dio/providers/Microsoft.Network/virtualNetworks/VNETB/events/126f84db-d5bd-46aa-949d-47391971d4e9/ticks/638943582391281768",
+    "level": "Informational",
+    "operationId": "04ca1edb-b6cc-4f94-82e7-b71f433d2be4",
+    "operationName": {
+        "value": "Microsoft.Network/virtualNetworks/write",
+        "localizedValue": "Create or Update Virtual Network"
+    },
+    "resourceGroupName": "AZ-900-lab-dio",
+    "resourceProviderName": {
+        "value": "Microsoft.Network",
+        "localizedValue": "Microsoft.Network"
+    },
+    "resourceType": {
+        "value": "Microsoft.Network/virtualNetworks",
+        "localizedValue": "Microsoft.Network/virtualNetworks"
+    },
+    "resourceId": "/subscriptions/fc26c807-0019-4a52-bbc9-83b6ae5ec3f9/resourcegroups/AZ-900-lab-dio/providers/Microsoft.Network/virtualNetworks/VNETB",
+    "status": {
+        "value": "Accepted",
+        "localizedValue": "Accepted"
+    },
+    "subStatus": {
+        "value": "Created",
+        "localizedValue": "Criado (Código de Status HTTP: 201)"
+    },
+    "submissionTimestamp": "2025-09-25T00:52:20Z",
+    "subscriptionId": "fc26c807-0019-4a52-bbc9-83b6ae5ec3f9",
+    "tenantId": "007de091-a738-4be9-a2c0-a430e69d2e92",
+    "properties": {
+        "statusCode": "Created",
+        "serviceRequestId": null,
+        "responseBody": "{\"name\":\"VNETB\",\"id\":\"/subscriptions/fc26c807-0019-4a52-bbc9-83b6ae5ec3f9/resourceGroups/AZ-900-lab-dio/providers/Microsoft.Network/virtualNetworks/VNETB\",\"etag\":\"W/\\\"28ab0983-9f07-4ae5-aa0b-63f324630598\\\"\",\"type\":\"Microsoft.Network/virtualNetworks\",\"location\":\"eastus2\",\"tags\":\"******\",\"properties\":{\"provisioningState\":\"Updating\",\"resourceGuid\":\"4a084947-ba95-4b13-b3d6-b2767c56ee13\",\"addressSpace\":{\"addressPrefixes\":[\"10.0.0.0/16\"]},\"encryption\":{\"enabled\":false,\"enforcement\":\"AllowUnencrypted\"},\"subnets\":[{\"name\":\"default\",\"id\":\"/subscriptions/fc26c807-0019-4a52-bbc9-83b6ae5ec3f9/resourceGroups/AZ-900-lab-dio/providers/Microsoft.Network/virtualNetworks/VNETB/subnets/default\",\"etag\":\"W/\\\"28ab0983-9f07-4ae5-aa0b-63f324630598\\\"\",\"properties\":{\"provisioningState\":\"Updating\",\"addressPrefixes\":[\"10.0.0.0/24\"],\"delegations\":[],\"privateEndpointNetworkPolicies\":\"Disabled\",\"privateLinkServiceNetworkPolicies\":\"Enabled\"},\"type\":\"Microsoft.Network/virtualNetworks/subnets\"}],\"virtualNetworkPeerings\":[],\"enableDdosProtection\":false}}",
+        "eventCategory": "Administrative",
+        "entity": "/subscriptions/fc26c807-0019-4a52-bbc9-83b6ae5ec3f9/resourcegroups/AZ-900-lab-dio/providers/Microsoft.Network/virtualNetworks/VNETB",
+        "message": "Microsoft.Network/virtualNetworks/write",
+        "hierarchy": "007de091-a738-4be9-a2c0-a430e69d2e92/fc26c807-0019-4a52-bbc9-83b6ae5ec3f9"
+    },
+    "relatedEvents": []
+}
